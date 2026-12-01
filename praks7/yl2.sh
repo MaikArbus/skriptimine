@@ -1,7 +1,4 @@
-
 #!/bin/bash
-# Skript küsib kasutajalt ridade ja tärnide arvu ning väljastab vastava kujundi.
-
 echo -n "Sisesta ridade arv: "
 read read_arv
 
